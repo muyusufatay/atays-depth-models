@@ -1,0 +1,22 @@
+Atay's Depth Analyzer — Third-Party Open-Source AI Models & Licenses
+====================================================================
+
+All commercial models distributed in this release are licensed under
+permissive open-source licenses (Apache-2.0 and MIT) allowing commercial
+redistribution.
+
+1. Depth Anything 3 (DA3Mono-Large & DA3-Base)
+   - Authors: ByteDance-Seed / Depth Anything Team
+   - Source: https://github.com/ByteDance-Seed/Depth-Anything-3
+   - License: Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0)
+
+2. BiRefNet Lite (1024p FP16 CoreML)
+   - Authors: Peng Zheng et al. (BiRefNet) & KICK Studio CoreML conversion
+   - Source: https://github.com/ZhengPeng7/BiRefNet
+   - License: MIT License
+
+3. NeuFlow v2 (neuflow_mixed, 512p FP16 CoreML)
+   - Authors: NeuField Robotics (Zhiyong Zhang et al.)
+   - Source: https://github.com/neufieldrobotics/NeuFlow_v2
+   - License: Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0)
+   - Modification note: Convex UpSample reshaped strictly to rank <= 5 for Apple CoreML ML Program compatibility (numerically identical, max_diff = 0.0).
